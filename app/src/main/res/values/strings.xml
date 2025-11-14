@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Inventory Manager</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_inventory">Inventory</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_subtitle">Overview of your inventory</string>
+    <string name="total_items">Total Items</string>
+    <string name="total_value">Total Value</string>
+    <string name="low_stock">Low Stock</string>
+    <string name="categories">Categories</string>
+    <string name="low_stock_alert">Low Stock Alert</string>
+    <string name="low_stock_description">Items that need immediate restocking</string>
+    <string name="all_stocked">All items are well stocked!</string>
+
+    <!-- Add Item -->
+    <string name="add_item_title">Add New Item</string>
+    <string name="add_item_subtitle">Fill in the details below</string>
+    <string name="item_name">Item Name</string>
+    <string name="item_name_hint">Enter item name</string>
+    <string name="category">Category</string>
+    <string name="quantity">Quantity</string>
+    <string name="price">Price (USD)</string>
+    <string name="low_stock_threshold">Low Stock Threshold</string>
+    <string name="low_stock_threshold_hint">Alert when quantity falls below this number</string>
+    <string name="description">Description (Optional)</string>
+    <string name="description_hint">Enter item description</string>
+    <string name="required_field">* Required</string>
+    <string name="save_item">Save Item</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Inventory List -->
+    <string name="no_items">No items yet</string>
+    <string name="add_first_item">Tap + to add your first item</string>
+    <string name="unit_price">Unit Price</string>
+    <string name="low_stock_badge">⚠ Low</string>
+
+    <!-- Messages -->
+    <string name="item_added">Item added successfully</string>
+    <string name="item_updated">Item updated successfully</string>
+    <string name="item_deleted">Item deleted</string>
+    <string name="fill_required_fields">Please fill all required fields</string>
+    <string name="error_occurred">An error occurred</string>
+
+    <!-- Content Descriptions -->
+    <string name="delete_item">Delete Item</string>
+    <string name="add_item">Add Item</string>
+    <string name="edit_item">Edit Item</string>
+
+    <!-- Categories -->
+    <string-array name="categories">
+        <item>Electronics</item>
+        <item>Furniture</item>
+        <item>Clothing</item>
+        <item>Food</item>
+        <item>Books</item>
+        <item>Tools</item>
+        <item>Sports</item>
+        <item>Toys</item>
+        <item>Health</item>
+        <item>Beauty</item>
+        <item>Automotive</item>
+    </string-array>
+
+</resources>

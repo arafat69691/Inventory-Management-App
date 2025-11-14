@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.invent.ui.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/inventoryListFragment"
+        android:name="com.example.invent.ui.InventoryListFragment"
+        android:label="Inventory" />
+
+    <fragment
+        android:id="@+id/itemDetailFragment"
+        android:name="com.example.invent.ui.ItemDetailFragment"
+        android:label="Item Detail" />
+
+</navigation>
